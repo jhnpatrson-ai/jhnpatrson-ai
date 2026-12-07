@@ -1,8 +1,8 @@
 ## Hi there 👋
 
-# AI Engineer
+# Software Engineer
 
-AI Engineer with 7+ years of experience building production systems across Computer Vision, Machine Learning, and modern generative AI. I focus on turning research into reliable, scalable applications — from real-time vision pipelines to multimodal agent systems.
+AI Engineer with 8+ years of experience building production systems across Computer Vision, Machine Learning, and modern generative AI. I focus on turning research into reliable, scalable applications — from real-time vision pipelines to multimodal agent systems.
 
 ## Current Focus
 
